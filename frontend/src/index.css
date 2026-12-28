@@ -1,0 +1,83 @@
+:root {
+  --bg-cream: #faf4e8;
+  --bg-cream-deep: #f2e8d5;
+  --bg-card: #fffdf8;
+  --ink-primary: #1f1b18;
+  --ink-secondary: #574f47;
+  --ink-muted: #8a7f74;
+  --terracotta: #c85a32;
+  --terracotta-dark: #a64420;
+  --saffron: #e89829;
+  --saffron-soft: #fdf0d5;
+  --asphalt: #2e353b;
+  --asphalt-light: #404952;
+  --emerald: #16803c;
+  --emerald-bg: #dcfce7;
+  --crimson: #b91c1c;
+  --crimson-bg: #fee2e2;
+  --amber: #b45309;
+  --amber-bg: #fef3c7;
+  --border-warm: #e2d5be;
+  --shadow-card: 0 8px 24px rgba(31, 27, 24, 0.08);
+  --shadow-elevated: 0 14px 36px rgba(31, 27, 24, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: var(--bg-cream);
+  color: var(--ink-primary);
+  font-family: 'Outfit', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Subtle warm Indian textile-inspired dot grid background */
+.market-backdrop {
+  background-color: var(--bg-cream);
+  background-image: radial-gradient(rgba(200, 90, 50, 0.08) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(200, 90, 50, 0.55);
+  }
+  70% {
+    transform: scale(1.03);
+    box-shadow: 0 0 0 14px rgba(200, 90, 50, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(200, 90, 50, 0);
+  }
+}
+
+.mic-recording {
+  animation: pulse-ring 1.5s infinite;
+}
+
+.ambiguous-highlight {
+  background: #fde68a;
+  color: #92400e;
+  border-bottom: 2px solid #d97706;
+  padding: 1px 6px;
+  border-radius: 5px;
+  font-weight: 700;
+}
